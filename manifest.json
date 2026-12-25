@@ -1,0 +1,10 @@
+{
+  "name": "오늘의 식탁",
+  "short_name": "오늘의 식탁",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f8f6",
+  "theme_color": "#315b4b",
+  "lang": "ko",
+  "icons": []
+}
